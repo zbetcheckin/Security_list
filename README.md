@@ -619,6 +619,7 @@ SSH dictionary | https://github.com/droope/pwlist
 Name | URL
 ------------------------------------ | ---------------------------------------------
 Awesome pentest | https://github.com/enaqx/awesome-pentest
+Darkmoon | https://github.com/ASCIT31/Dark-Moon
 Awesome WAF | https://github.com/0xInfection/Awesome-WAF
 Footprinting - Procedure & tools | http://www.0daysecurity.com/penetration-testing/network-footprinting.html
 GNU/Linux privilege escalation | https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/ :star:
