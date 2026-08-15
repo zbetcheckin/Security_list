@@ -554,7 +554,7 @@ Pipl | https://pipl.com/
 Peek you | http://www.peekyou.com/
 Lullar | http://com.lullar.com/
 Lakako | http://www.lakako.com/
-Yasni | http://www.yasni.com/
+Yasni | https://www.yasni.com/
 User search | https://usersearch.org/
 Google | https://www.google.com/advanced_search
 Google dorks | `intext:lastName firstName`
@@ -572,6 +572,7 @@ Speed phish framework | https://github.com/tatanus/SPF
 Browser exploitation framework | https://github.com/beefproject/beef
 The harvester | https://github.com/laramies/theHarvester
 Meta goofil | https://github.com/laramies/metagoofil
+Xquik | https://github.com/Xquik-dev/x-twitter-scraper
 
 
 ## OS X
