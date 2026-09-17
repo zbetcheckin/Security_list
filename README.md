@@ -392,6 +392,7 @@ Lock wiki | http://www.lockwiki.com/
 Name | URL
 ------------------------------------ | ---------------------------------------------
 10 Minute Mail | http://10minutemail.com
+* [Mailfo](https://mailfo.pages.dev) - 临时邮箱/隐私一次性验证码接收服务
 DNSBL | https://en.wikipedia.org/wiki/DNSBL
 DKIM validator | http://dkimvalidator.com/
 Email recon | https://github.com/laramies/theHarvester
