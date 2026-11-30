@@ -150,6 +150,7 @@ DNS stuff | http://www.dnsstuff.com/
 Domain analysis list | https://github.com/rshipp/awesome-malware-analysis/#domain-analysis
 Domain hijacking intro | https://en.wikipedia.org/wiki/Domain_hijacking
 Expired domain | https://www.expireddomains.net/backorder-expired-domains/
+Pending delete domains | https://pendingdelete.net/
 Google | https://www.google.com/transparencyreport/safebrowsing/diagnostic/
 Into dns | http://www.intodns.com/
 Multi RBL | http://multirbl.valli.org/lookup/ :star:
