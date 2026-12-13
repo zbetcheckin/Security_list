@@ -555,7 +555,7 @@ Peek you | http://www.peekyou.com/
 Lullar | http://com.lullar.com/
 Lakako | http://www.lakako.com/
 Yasni | http://www.yasni.com/
-User search | https://usersearch.org/
+User search | https://usersearch.com/
 Google | https://www.google.com/advanced_search
 Google dorks | `intext:lastName firstName`
 Google dorks | `insubject:lastName firstName`
